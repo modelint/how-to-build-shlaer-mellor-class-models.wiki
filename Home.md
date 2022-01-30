@@ -1,0 +1,3 @@
+Welcome to the how-to-build-shlaer-mellor-class-models wiki!
+
+Because you have to start somewhere...
